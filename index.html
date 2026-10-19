@@ -1,71 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Восстановление после инсульта</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF9F5">
+  <meta name="description" content="Мягкие упражнения для тренировки чтения и внимания после инсульта.">
+  <title>Восстановление после инсульта</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="screen-hub" class="active">
-        <header>
-            <button id="lang-switcher">RU | EN</button>
-            <h1 id="greeting">Какое занятие выберем сегодня?</h1>
-        </header>
-        <main>
-            <div class="module-card" id="module-syllables">
-                <img src="syllables-icon.png" alt="Собери слово из слогов">
-                <h2>Собери слово из слогов</h2>
-                <p>Тренируем чтение, слоговую структуру и речь</p>
-            </div>
-            <div class="module-card" id="module-letters">
-                <img src="letters-icon.png" alt="Колода букв">
-                <h2>Колода букв</h2>
-                <p>Тренируем зрительное внимание и дополнение слов</p>
-            </div>
-        </main>
-    </div>
+  <div id="app">
+    <section id="screen-hub" class="screen active" aria-labelledby="greeting">
+      <header class="hub-header">
+        <div class="header-inner">
+          <p class="eyebrow" data-i18n="appName">Занятия для восстановления</p>
+          <button id="lang-switcher" class="language-switcher" type="button" aria-label="Switch language">RU | EN</button>
+          <h1 id="greeting"></h1>
+          <p class="hub-intro" data-i18n="hubIntro">Выберите спокойное занятие. Можно заниматься в своём темпе.</p>
+        </div>
+      </header>
+      <main id="module-grid" class="module-grid" aria-label="Exercises">
+        <section class="module-category" aria-labelledby="category-speech-title">
+          <h2 id="category-speech-title" data-i18n="speechCategory">Речь и буквы</h2>
+          <div class="category-modules">
+        <button class="module-card" id="module-syllables" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-letters" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-story" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+          </div>
+        </section>
+        <section class="module-category" aria-labelledby="category-daily-title">
+          <h2 id="category-daily-title" data-i18n="dailyCategory">Жизнь и быт</h2>
+          <div class="category-modules">
+        <button class="module-card" id="module-shopping" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-matching" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-clock" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-body" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-maze" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+          </div>
+        </section>
+      </main>
+    </section>
 
-    <div id="screen-syllables">
-        <header>
-            <button id="back-to-menu-syllables">← В меню</button>
-            <h1 id="syllables-title">Собери слово из слогов</h1>
-            <div id="progress-indicators-syllables">
-                ● ● ○ ○ ○
-            </div>
-        </header>
-        <main>
-            <div id="hint-icon-syllables">
-                <img src="hint-icon.png" alt="Подсказка">
-                <button id="listen-word-syllables">🔊 Послушать слово</button>
-            </div>
-            <div id="target-slots-syllables">
-                <!-- Target slots will be generated by JavaScript -->
-            </div>
-            <div id="syllable-tiles-syllables">
-                <!-- Syllable tiles will be generated by JavaScript -->
-            </div>
-        </main>
-    </div>
+    <section id="screen-syllables" class="screen exercise-screen" aria-labelledby="syllables-title" hidden>
+      <header class="exercise-header">
+        <button id="back-to-menu-syllables" class="secondary-button" type="button"></button>
+        <h1 id="syllables-title"></h1>
+        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★★</button><button type="button" data-level="3" aria-label="Level 3">★★★</button></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button><div id="progress-indicators-syllables" class="progress-indicators" aria-label="Progress"></div></div>
+      </header>
+      <main class="exercise-content">
+        <div class="prompt-row">
+          <span id="hint-icon-syllables" class="hint-icon" aria-hidden="true"></span>
+          <button id="listen-word-syllables" class="secondary-button listen-button" type="button"></button>
+        </div>
+        <p id="syllables-instruction" class="instruction"></p>
+        <div id="target-slots-syllables" class="target-slots"></div>
+        <div id="syllable-tiles-syllables" class="tile-tray"></div>
+        <button id="next-syllables" class="next-button" type="button" hidden></button>
+      </main>
+    </section>
 
-    <div id="screen-letters">
-        <header>
-            <button id="back-to-menu-letters">← В меню</button>
-            <div id="progress-indicators-letters">
-                ● ● ○ ○ ○
-            </div>
-        </header>
-        <main>
-            <div id="word-mask-letters">
-                <span id="word-mask-text">К [ ? ] Т</span>
-                <img src="hint-icon.png" alt="Подсказка">
-            </div>
-            <div id="letter-deck-letters">
-                <!-- Letter cards will be generated by JavaScript -->
-            </div>
-        </main>
-    </div>
+    <section id="screen-letters" class="screen exercise-screen" aria-labelledby="letters-title" hidden>
+      <header class="exercise-header">
+        <button id="back-to-menu-letters" class="secondary-button" type="button"></button>
+        <h1 id="letters-title"></h1>
+        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★★</button><button type="button" data-level="3" aria-label="Level 3">★★★</button></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button><div id="progress-indicators-letters" class="progress-indicators" aria-label="Progress"></div></div>
+      </header>
+      <main class="exercise-content">
+        <div class="prompt-row">
+          <span id="hint-icon-letters" class="hint-icon" aria-hidden="true"></span>
+          <button id="listen-word-letters" class="secondary-button listen-button" type="button"></button>
+        </div>
+        <p id="letters-instruction" class="instruction"></p>
+        <div id="word-mask-letters" class="word-mask" aria-label="Word with a missing letter"></div>
+        <div id="letter-deck-letters" class="letter-deck"></div>
+        <button id="next-letters" class="next-button" type="button" hidden></button>
+      </main>
+    </section>
 
-    <script src="app.js"></script>
+    <section id="screen-practical" class="screen exercise-screen" aria-labelledby="practical-title" hidden>
+      <header class="exercise-header">
+        <button id="back-to-menu-practical" class="secondary-button" type="button"></button>
+        <h1 id="practical-title"></h1>
+        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★★</button><button type="button" data-level="3" aria-label="Level 3">★★★</button></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button></div>
+      </header>
+      <main id="practical-content" class="exercise-content practical-content"></main>
+    </section>
+
+    <div id="feedback-overlay" class="feedback-overlay" role="presentation" hidden>
+      <section class="feedback-panel" role="alertdialog" aria-modal="true" aria-labelledby="feedback-title" aria-describedby="feedback-message">
+        <h2 id="feedback-title"></h2>
+        <p id="feedback-message"></p>
+        <button id="feedback-action" class="next-button" type="button"></button>
+      </section>
+    </div>
+    <p id="live-message" class="live-message" role="status" aria-live="polite"></p>
+  </div>
+  <script src="tasks/syllables.js"></script>
+  <script src="tasks/letters.js"></script>
+  <script src="tasks/story.js"></script>
+  <script src="tasks/shopping.js"></script>
+  <script src="tasks/matching.js"></script>
+  <script src="tasks/clock.js"></script>
+  <script src="tasks/body.js"></script>
+  <script src="tasks/maze.js"></script>
+  <script src="tasks/index.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
