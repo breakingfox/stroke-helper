@@ -843,7 +843,37 @@ window.REHAB_TASK_DATA.letters = {
         "У",
         "Е"
       ]
-    }
+    },
+    { "wordMask": "СЕМ_Я", "targetLetter": "Ь", "fullWord": "СЕМЬЯ", "hintIcon": "👨‍👩‍👧", "deck": ["Е", "Ь", "Я", "И"] },
+    { "wordMask": "ПОДУШ_А", "targetLetter": "К", "fullWord": "ПОДУШКА", "hintIcon": "🛏️", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "КАРАНДА_", "targetLetter": "Ш", "fullWord": "КАРАНДАШ", "hintIcon": "✏️", "deck": ["Щ", "Ш", "Ж", "С"] },
+    { "wordMask": "П_РОГ", "targetLetter": "И", "fullWord": "ПИРОГ", "hintIcon": "🥧", "deck": ["И", "Е", "А", "О"] },
+    { "wordMask": "ЗАМ_К", "targetLetter": "О", "fullWord": "ЗАМОК", "hintIcon": "🔒", "deck": ["А", "О", "У", "И"] },
+    { "wordMask": "КОМ_АТА", "targetLetter": "Н", "fullWord": "КОМНАТА", "hintIcon": "🏠", "deck": ["М", "Н", "Т", "К"] },
+    { "wordMask": "ВОРО_А", "targetLetter": "Н", "fullWord": "ВОРОНА", "hintIcon": "🐦", "deck": ["М", "Н", "Т", "К"] },
+    { "wordMask": "БАБОЧ_А", "targetLetter": "К", "fullWord": "БАБОЧКА", "hintIcon": "🦋", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "МЕДВЕ_Ь", "targetLetter": "Д", "fullWord": "МЕДВЕДЬ", "hintIcon": "🐻", "deck": ["Б", "Д", "Т", "К"] },
+    { "wordMask": "ЛИС_НОК", "targetLetter": "Е", "fullWord": "ЛИСЕНОК", "hintIcon": "🦊", "deck": ["А", "Е", "И", "О"] },
+    { "wordMask": "МЫШ_А", "targetLetter": "К", "fullWord": "МЫШКА", "hintIcon": "🐭", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "СВЕ_А", "targetLetter": "Ч", "fullWord": "СВЕЧА", "hintIcon": "🕯️", "deck": ["Щ", "Ч", "Ж", "С"] },
+    { "wordMask": "ФОНА_Ь", "targetLetter": "Р", "fullWord": "ФОНАРЬ", "hintIcon": "🔦", "deck": ["Л", "Р", "Т", "К"] },
+    { "wordMask": "БАРА_АН", "targetLetter": "Б", "fullWord": "БАРАБАН", "hintIcon": "🥁", "deck": ["П", "Б", "Т", "К"] },
+    { "wordMask": "МА_ЬЧИК", "targetLetter": "Л", "fullWord": "МАЛЬЧИК", "hintIcon": "🧒", "deck": ["М", "Л", "Т", "К"] },
+    { "wordMask": "ДЕВОЧ_А", "targetLetter": "К", "fullWord": "ДЕВОЧКА", "hintIcon": "👧", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "ПЛА_ОК", "targetLetter": "Т", "fullWord": "ПЛАТОК", "hintIcon": "🧣", "deck": ["Л", "Т", "К", "Н"] },
+    { "wordMask": "ПА_ЬЧИК", "targetLetter": "Л", "fullWord": "ПАЛЬЧИК", "hintIcon": "☝️", "deck": ["М", "Л", "Т", "К"] },
+    { "wordMask": "ГОЛУ_Ь", "targetLetter": "Б", "fullWord": "ГОЛУБЬ", "hintIcon": "🕊️", "deck": ["П", "Б", "Т", "К"] },
+    { "wordMask": "ТАРЕЛ_А", "targetLetter": "К", "fullWord": "ТАРЕЛКА", "hintIcon": "🍽️", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "БУТЫЛ_А", "targetLetter": "К", "fullWord": "БУТЫЛКА", "hintIcon": "🍼", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "МАНДА_ИН", "targetLetter": "Р", "fullWord": "МАНДАРИН", "hintIcon": "🍊", "deck": ["Л", "Р", "Т", "К"] },
+    { "wordMask": "МОЛОТО_", "targetLetter": "К", "fullWord": "МОЛОТОК", "hintIcon": "🔨", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "ЛОШАД_А", "targetLetter": "К", "fullWord": "ЛОШАДКА", "hintIcon": "🐴", "deck": ["М", "К", "Т", "Н"] },
+    { "wordMask": "ГОР_ОК", "targetLetter": "Ш", "fullWord": "ГОРШОК", "hintIcon": "🪴", "deck": ["Щ", "Ш", "Ж", "С"] },
+    { "wordMask": "КУВ_ИН", "targetLetter": "Ш", "fullWord": "КУВШИН", "hintIcon": "🏺", "deck": ["Щ", "Ш", "Ж", "С"] },
+    { "wordMask": "СНЕГИ_Ь", "targetLetter": "Р", "fullWord": "СНЕГИРЬ", "hintIcon": "🐦", "deck": ["Л", "Р", "Т", "К"] },
+    { "wordMask": "ЧЕРЕ_НЯ", "targetLetter": "Ш", "fullWord": "ЧЕРЕШНЯ", "hintIcon": "🍒", "deck": ["Щ", "Ш", "Ж", "С"] },
+    { "wordMask": "ПЕЧЕН_Е", "targetLetter": "Ь", "fullWord": "ПЕЧЕНЬЕ", "hintIcon": "🍪", "deck": ["Е", "Ь", "Я", "И"] },
+    { "wordMask": "КОВ_ИК", "targetLetter": "Р", "fullWord": "КОВРИК", "hintIcon": "🧶", "deck": ["Л", "Р", "Т", "К"] }
   ],
   "en": [
     {

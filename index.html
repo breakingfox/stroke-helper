@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FBF9F5">
+  <meta name="theme-color" content="#FAF7F2">
   <meta name="description" content="Мягкие упражнения для тренировки чтения и внимания после инсульта.">
   <title>Восстановление после инсульта</title>
   <link rel="stylesheet" href="style.css">
@@ -28,12 +28,27 @@
           <span class="module-card-title"></span>
           <span class="module-card-description"></span>
         </button>
+        <button class="module-card" id="module-fill_syllables" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
         <button class="module-card" id="module-letters" type="button">
           <span class="module-icon" aria-hidden="true"></span>
           <span class="module-card-title"></span>
           <span class="module-card-description"></span>
         </button>
+        <button class="module-card" id="module-phrases" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
         <button class="module-card" id="module-story" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-complex_text" type="button">
           <span class="module-icon" aria-hidden="true"></span>
           <span class="module-card-title"></span>
           <span class="module-card-description"></span>
@@ -68,6 +83,16 @@
           <span class="module-card-title"></span>
           <span class="module-card-description"></span>
         </button>
+        <button class="module-card" id="module-odd_one_out" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
+        <button class="module-card" id="module-seasons" type="button">
+          <span class="module-icon" aria-hidden="true"></span>
+          <span class="module-card-title"></span>
+          <span class="module-card-description"></span>
+        </button>
           </div>
         </section>
       </main>
@@ -77,12 +102,13 @@
       <header class="exercise-header">
         <button id="back-to-menu-syllables" class="secondary-button" type="button"></button>
         <h1 id="syllables-title"></h1>
-        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★★</button><button type="button" data-level="3" aria-label="Level 3">★★★</button></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button><div id="progress-indicators-syllables" class="progress-indicators" aria-label="Progress"></div></div>
+        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★</button><button type="button" data-level="3" aria-label="Level 3">★</button><span class="difficulty-label"></span></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button><div id="progress-indicators-syllables" class="progress-indicators" aria-label="Progress"></div></div>
       </header>
       <main class="exercise-content">
         <div class="prompt-row">
           <span id="hint-icon-syllables" class="hint-icon" aria-hidden="true"></span>
           <button id="listen-word-syllables" class="secondary-button listen-button" type="button"></button>
+          <button id="hint-syllables" class="hint-toggle legacy-hint-toggle" type="button" aria-expanded="false"></button>
         </div>
         <p id="syllables-instruction" class="instruction"></p>
         <div id="target-slots-syllables" class="target-slots"></div>
@@ -95,12 +121,13 @@
       <header class="exercise-header">
         <button id="back-to-menu-letters" class="secondary-button" type="button"></button>
         <h1 id="letters-title"></h1>
-        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★★</button><button type="button" data-level="3" aria-label="Level 3">★★★</button></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button><div id="progress-indicators-letters" class="progress-indicators" aria-label="Progress"></div></div>
+        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★</button><button type="button" data-level="3" aria-label="Level 3">★</button><span class="difficulty-label"></span></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button><div id="progress-indicators-letters" class="progress-indicators" aria-label="Progress"></div></div>
       </header>
       <main class="exercise-content">
         <div class="prompt-row">
           <span id="hint-icon-letters" class="hint-icon" aria-hidden="true"></span>
           <button id="listen-word-letters" class="secondary-button listen-button" type="button"></button>
+          <button id="hint-letters" class="hint-toggle legacy-hint-toggle" type="button" aria-expanded="false"></button>
         </div>
         <p id="letters-instruction" class="instruction"></p>
         <div id="word-mask-letters" class="word-mask" aria-label="Word with a missing letter"></div>
@@ -113,14 +140,15 @@
       <header class="exercise-header">
         <button id="back-to-menu-practical" class="secondary-button" type="button"></button>
         <h1 id="practical-title"></h1>
-        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★★</button><button type="button" data-level="3" aria-label="Level 3">★★★</button></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button></div>
+        <div class="header-tools"><div class="difficulty-control" role="group" aria-label="Difficulty"><button type="button" data-level="1" aria-label="Level 1">★</button><button type="button" data-level="2" aria-label="Level 2">★</button><button type="button" data-level="3" aria-label="Level 3">★</button><span class="difficulty-label"></span></div><button class="mute-button" type="button" aria-label="Mute audio">🔊</button></div>
       </header>
       <main id="practical-content" class="exercise-content practical-content"></main>
     </section>
 
     <div id="feedback-overlay" class="feedback-overlay" role="presentation" hidden>
-      <section class="feedback-panel" role="alertdialog" aria-modal="true" aria-labelledby="feedback-title" aria-describedby="feedback-message">
+      <section class="feedback-panel" role="alertdialog" aria-modal="true" aria-labelledby="feedback-title" aria-describedby="feedback-answer feedback-message">
         <h2 id="feedback-title"></h2>
+        <p id="feedback-answer" hidden></p>
         <p id="feedback-message"></p>
         <button id="feedback-action" class="next-button" type="button"></button>
       </section>
@@ -129,12 +157,20 @@
   </div>
   <script src="tasks/syllables.js"></script>
   <script src="tasks/letters.js"></script>
+  <script src="tasks/phrases.js"></script>
+  <script src="tasks/fill_syllables.js"></script>
+  <script src="tasks/odd_one_out.js"></script>
   <script src="tasks/story.js"></script>
+  <script src="tasks/complex_text.js"></script>
+  <script src="tasks/seasons.js"></script>
   <script src="tasks/shopping.js"></script>
   <script src="tasks/matching.js"></script>
   <script src="tasks/clock.js"></script>
   <script src="tasks/body.js"></script>
   <script src="tasks/maze.js"></script>
+  <script src="tasks/ru_extra_words.js"></script>
+  <script src="tasks/ru_extra_phrases.js"></script>
+  <script src="tasks/ru_extra_story.js"></script>
   <script src="tasks/index.js"></script>
   <script src="app.js"></script>
 </body>

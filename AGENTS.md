@@ -21,6 +21,7 @@
 
 - Preserve the calm, non-competitive experience: no timers, countdowns, penalties, or score pressure.
 - Keep controls keyboard-operable and touch targets at least 80 × 80 px. Syllable placement must retain both tap-to-place and drag alternatives.
+- Every exercise must provide a working hint at every difficulty level; do not hide or disable hints at lower levels.
 - Keep shared UI translations in `app.js` and activity-specific prompts, labels, options, and settings in the activity's `tasks/<name>.js` file.
 - Respect `prefers-reduced-motion`; provide accessible labels and status feedback for interactive changes.
 

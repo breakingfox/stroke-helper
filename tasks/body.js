@@ -9,8 +9,12 @@ window.REHAB_TASK_DATA.body = {
     { key: "head", ru: "Голова", en: "Head" },
     { key: "arm", ru: "Рука", en: "Arm" },
     { key: "leg", ru: "Нога", en: "Leg" },
-    { key: "shoulder", ru: "Плечо", en: "Shoulder" }
+    { key: "shoulder", ru: "Плечо", en: "Shoulder" },
+    { key: "hand", ru: "Кисть", en: "Hand" },
+    { key: "foot", ru: "Ступня", en: "Foot" },
+    { key: "eye", ru: "Глаз", en: "Eye" },
+    { key: "chest", ru: "Грудь", en: "Chest" }
   ],
   roundsAtGentleLevel: 3,
-  roundsAtOtherLevels: 4
+  roundsAtOtherLevels: 8
 };
